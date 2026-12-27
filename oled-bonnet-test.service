@@ -1,0 +1,14 @@
+[Unit]
+Description=Adafruit OLED Bonnet display and button test
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/oled-bonnet-test
+ExecStart=/opt/oled-bonnet-test/venv/bin/python /opt/oled-bonnet-test/oled_bonnet_test.py
+Restart=on-failure
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
