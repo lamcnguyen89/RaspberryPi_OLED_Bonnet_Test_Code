@@ -14,7 +14,9 @@ reboot. The installer checks that `/dev/i2c-1` exists.
 From this directory, run:
 
 ```sh
+sudo raspi-config nonint do_onewire 1
 sudo bash ./install.sh
+sudo reboot
 ```
 
 The installer installs the Python dependencies, installs and enables the
